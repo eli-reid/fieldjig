@@ -1,4 +1,4 @@
-# Documentation Index (`project-manager-app`)
+# Documentation Index (`Field Jig`)
 
 Use this index to find current, canonical documentation quickly.
 
